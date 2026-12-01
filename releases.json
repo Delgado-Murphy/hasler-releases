@@ -9,7 +9,9 @@
       "kind": "patch",
       "prerelease": false,
       "notes": "A routine update of the programs the radio is built on, nothing else changes:\n\n- go-librespot (the Spotify engine) 0.10.7, was 0.10.6.",
-      "channels": [],
+      "channels": [
+        "bench"
+      ],
       "halted": [],
       "requires_migration": false,
       "min_from_seq": 0,
@@ -3188,5 +3190,5 @@
       }
     }
   ],
-  "updated": "2026-12-01T23:52:57Z"
+  "updated": "2026-12-01T23:53:20Z"
 }
