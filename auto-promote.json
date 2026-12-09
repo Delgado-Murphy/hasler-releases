@@ -3,6 +3,13 @@
   "paused": false,
   "history": [
     {
+      "version": "1.7.16",
+      "channel": "stable",
+      "bench_since": "2026-12-01T23:53:17Z",
+      "dispatched": "2026-12-09T21:40:03Z",
+      "run": "https://github.com/Delgado-Murphy/hasler-releases/actions/runs/48411641176"
+    },
+    {
       "version": "1.7.15",
       "channel": "stable",
       "bench_since": "2026-11-22T01:52:33Z",
@@ -17,5 +24,5 @@
       "run": "https://github.com/Delgado-Murphy/hasler-releases/actions/runs/41312751984"
     }
   ],
-  "updated": "2026-11-29T15:50:55Z"
+  "updated": "2026-12-09T21:40:03Z"
 }
