@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "bench",
-  "issued": "2026-12-09T16:56:10Z",
-  "expires": "2026-12-23T16:56:10Z",
+  "issued": "2026-12-10T18:27:57Z",
+  "expires": "2026-12-24T18:27:57Z",
   "current": {
     "version": "1.7.16",
     "seq": 1071699,
