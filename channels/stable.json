@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "stable",
-  "issued": "2026-12-14T19:31:07Z",
-  "expires": "2026-12-28T19:31:07Z",
+  "issued": "2026-12-15T23:21:47Z",
+  "expires": "2026-12-29T23:21:47Z",
   "current": {
     "version": "1.7.16",
     "seq": 1071699,
