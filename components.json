@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "issued": "2026-12-16T21:16:44Z",
-  "expires": "2026-12-30T21:16:44Z",
+  "issued": "2026-12-17T22:18:31Z",
+  "expires": "2026-12-31T22:18:31Z",
   "components": {
     "yt-dlp": {
       "candidates": [
