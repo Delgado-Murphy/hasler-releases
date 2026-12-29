@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "bench",
-  "issued": "2026-12-29T11:13:54Z",
-  "expires": "2027-01-12T11:13:54Z",
+  "issued": "2026-12-29T13:35:01Z",
+  "expires": "2027-01-12T13:35:01Z",
   "current": {
-    "version": "1.7.16",
-    "seq": 1071699,
-    "release_url": "https://github.com/Delgado-Murphy/hasler-releases/releases/download/v1.7.16/release.json",
-    "release_sha256": "ef64327922482b1df96ee6a904b289dffc574de129ead441c7f8e318c201cbc6"
+    "version": "1.7.18",
+    "seq": 1071899,
+    "release_url": "https://github.com/Delgado-Murphy/hasler-releases/releases/download/v1.7.18/release.json",
+    "release_sha256": "a75d93a8f12d53dcd5770e69acaf3b143028e2bf63a1e08cd68b3c5e3204b00f"
   },
   "halted": [],
   "min_supported_seq": 0,
@@ -19,8 +19,8 @@
     ]
   },
   "ring_open": {
-    "0": "2026-12-01T23:53:17Z",
-    "1": "2026-12-01T23:53:17Z",
-    "2": "2026-12-01T23:53:17Z"
+    "0": "2026-12-29T13:35:01Z",
+    "1": "2026-12-29T13:35:01Z",
+    "2": "2026-12-29T13:35:01Z"
   }
 }

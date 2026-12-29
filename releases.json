@@ -9,7 +9,9 @@
       "kind": "patch",
       "prerelease": false,
       "notes": "A routine update of the programs the radio is built on, nothing else changes:\n\n- Deno (the JavaScript runtime yt-dlp uses for YouTube) 2.9.10, was 2.9.9.",
-      "channels": [],
+      "channels": [
+        "bench"
+      ],
       "halted": [],
       "requires_migration": false,
       "min_from_seq": 0,
@@ -3239,5 +3241,5 @@
       }
     }
   ],
-  "updated": "2026-12-29T13:34:50Z"
+  "updated": "2026-12-29T13:35:02Z"
 }
