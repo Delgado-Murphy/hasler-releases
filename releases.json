@@ -2,6 +2,54 @@
   "schema": 1,
   "releases": [
     {
+      "version": "1.7.18",
+      "seq": 1071899,
+      "date": "2026-12-29T13:34:49Z",
+      "created": "2026-12-29T13:29:52Z",
+      "kind": "patch",
+      "prerelease": false,
+      "notes": "A routine update of the programs the radio is built on, nothing else changes:\n\n- Deno (the JavaScript runtime yt-dlp uses for YouTube) 2.9.10, was 2.9.9.",
+      "channels": [],
+      "halted": [],
+      "requires_migration": false,
+      "min_from_seq": 0,
+      "variants": [
+        "excelsior",
+        "hasler-hm",
+        "hasler-hm-hat"
+      ],
+      "release_page": "https://github.com/Delgado-Murphy/hasler-releases/releases/tag/v1.7.18",
+      "assets": {
+        "tarball": {
+          "name": "hasler-1.7.18-arm64.tar.zst",
+          "url": "https://github.com/Delgado-Murphy/hasler-releases/releases/download/v1.7.18/hasler-1.7.18-arm64.tar.zst",
+          "size": 41588661,
+          "sha256": "910377d239cf1587b52bf38077a6baa293496f062443a43f839ce83dc9cce20c"
+        },
+        "release_json": {
+          "name": "release.json",
+          "url": "https://github.com/Delgado-Murphy/hasler-releases/releases/download/v1.7.18/release.json",
+          "size": 998,
+          "sha256": "a75d93a8f12d53dcd5770e69acaf3b143028e2bf63a1e08cd68b3c5e3204b00f"
+        },
+        "signature": {
+          "name": "release.json.sig",
+          "url": "https://github.com/Delgado-Murphy/hasler-releases/releases/download/v1.7.18/release.json.sig",
+          "size": 310
+        },
+        "sbom": {
+          "name": "hasler-1.7.18.cdx.json",
+          "url": "https://github.com/Delgado-Murphy/hasler-releases/releases/download/v1.7.18/hasler-1.7.18.cdx.json",
+          "size": 20404
+        },
+        "sha256sums": {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/Delgado-Murphy/hasler-releases/releases/download/v1.7.18/SHA256SUMS",
+          "size": 256
+        }
+      }
+    },
+    {
       "version": "1.7.16",
       "seq": 1071699,
       "date": "2026-12-01T23:52:55Z",
@@ -3191,5 +3239,5 @@
       }
     }
   ],
-  "updated": "2026-12-09T21:40:17Z"
+  "updated": "2026-12-29T13:34:50Z"
 }
